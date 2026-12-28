@@ -23,4 +23,4 @@ Analyse UrbanKart's 2025 sales performance across cities, categories, months, an
 - **Payment Mix:** UPI revenue share is 42.1% (₹6,52,272.45 of ₹15,48,830.50); lesson reference notes 45.3% UPI share and 21.6% COD share.
 
 ## Dashboard Preview
-![UrbanKart Sales Dashboard](dashboard.png)
+UrbanKart_Sales_Dashboard_2025.xlsx
